@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+sqlalchemy
+requests
+PyPDF2
+io
+google-cloud-aiplatform 
+chromad
+psycopg2-binary

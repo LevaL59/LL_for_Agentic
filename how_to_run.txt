@@ -1,0 +1,6 @@
+# run as service
+docker build -t fastapi-patient .
+docker run -p 8000:8000 -e REMOTE_FILE_URL="https://example.com/data.csv" fastapi-patient
+
+# request url sample
+http://localhost:8000/patient/123
